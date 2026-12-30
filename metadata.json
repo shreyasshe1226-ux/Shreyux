@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Doom Arena",
+  "description": "Play as Dr. Doom with Flight, Earth Slam, and Arcane Blast powers against Thor, Steve, Tony, and Hulk. Smooth 30/60 FPS controls for Android, iOS, and desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
